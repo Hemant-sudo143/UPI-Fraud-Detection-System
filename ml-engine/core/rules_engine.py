@@ -9,7 +9,8 @@ def check_heuristic_rules(upi_id: str, amount: float) -> dict:
     domain = upi_id[upi_id.find('@'):] if '@' in upi_id else ""
     
     # Rule 1: Known suspicious domain keywords
-    if any(suspicious in domain.lower() for suspicious in SUSPICIOUS_DOMAINS):
+        words = ''.join(c if c.isalpha() else ' ' for c in upi_id.lower()).split()
+    if any(s in domain.lower() or s[1:] in words for s in SUSPICIOUS_DOMAINS):
         return {
             "risk": "HIGH",
             "confidence": 99.0,
