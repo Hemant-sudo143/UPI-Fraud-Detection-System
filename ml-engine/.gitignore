@@ -1,0 +1,29 @@
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Machine Learning Artifacts
+models/*.pkl
+models/*.h5
+models/*.joblib
+
+# Data (Ignore raw and processed massive files, but keep sample payload)
+data/raw/*.csv
+data/processed/*.csv
+data/processed/*.parquet
+!data/sample_payload.json
+
+# OS generated files
+.DS_Store
+Thumbs.db

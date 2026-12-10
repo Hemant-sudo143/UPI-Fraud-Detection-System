@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "UPI Fraud Shield",
+    "slug": "upi-fraud-shield",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#050B18"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "UPI Fraud Shield needs camera access to scan and verify UPI QR codes instantly."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#050B18"
+      },
+      "package": "com.yourname.upifraudshield",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.VIBRATE",
+        "android.permission.ACCESS_NETWORK_STATE"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow UPI Fraud Shield to access your camera to scan QR codes."
+        }
+      ],
+      "expo-status-bar"
+    ]
+  }
+}

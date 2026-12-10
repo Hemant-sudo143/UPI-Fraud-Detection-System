@@ -1,0 +1,21 @@
+{
+  "_comment": "USE THESE PAYLOADS TO TEST THE API VIA POSTMAN OR SWAGGER UI",
+  
+  "safe_transaction_test": {
+    "upiId": "merchant.zomato@okhdfc",
+    "amount": 450.50,
+    "networkType": "WiFi"
+  },
+
+  "high_risk_scam_test": {
+    "upiId": "urgent.kyc.update.88291@ybl",
+    "amount": 85000.00,
+    "networkType": "4G"
+  },
+
+  "heuristic_rule_block_test": {
+    "upiId": "free.cashback.claim@paytm",
+    "amount": 500.00,
+    "networkType": "5G"
+  }
+}
